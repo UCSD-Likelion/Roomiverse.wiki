@@ -1,1 +1,1 @@
-Welcome to the 2025-Winter-Team-1 wiki!
+UCSD 멋사 Team 1 위키입니다.
